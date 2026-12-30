@@ -17,6 +17,7 @@ function addTask() {
   li.appendChild(deleteBtn);
   taskList.appendChild(li);
   taskInput.value = '';
+  taskInput.focus();
 }
 
 addBtn.addEventListener('click', addTask);
